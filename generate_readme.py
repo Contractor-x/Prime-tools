@@ -5,6 +5,8 @@ from core import HackingToolsCollection
 from hackingtool import all_tools
 
 
+import utils.transport
+import utils.session
 def sanitize_anchor(s):
     return re.sub(r"\W", "-", s.lower())
 
